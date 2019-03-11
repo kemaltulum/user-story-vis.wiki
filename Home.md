@@ -10,5 +10,7 @@ The project aims to provide visual representation for user stories so that they 
 * Table View
 * Word Cloud
 
+### Component Diagram
+You can look the details of the project [here](https://github.com/kemaltulum/bouncmpe-senior-project/wiki/Component-Diagram)
 ### Prototype
 [Prototype](https://xd.adobe.com/view/00846df6-c769-49e7-4e58-01989ffca681-76b5/screen/fc185e59-a3d4-4a92-8c83-a3671a57f473/Web-1920-3)
