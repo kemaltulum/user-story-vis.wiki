@@ -11,7 +11,7 @@ The project aims to provide visual representation for user stories so that they 
 * Word Cloud
 
 ## Live Demo
-[Website](http://senor-project-dev.us-west-2.elasticbeanstalk.com)
+[Website](http://senor-project-dev.us-west-2.elasticbeanstalk.com) \
 [D3 Tree](https://www.npmjs.com/package/react-d3-tree)
 
 ### Component Diagram
