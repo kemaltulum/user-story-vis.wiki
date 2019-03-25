@@ -10,6 +10,8 @@ The project aims to provide visual representation for user stories so that they 
 * Table View
 * Word Cloud
 
+## Live Demo
+[Website](http://senor-project-dev.us-west-2.elasticbeanstalk.com)
 ### Component Diagram
 You can look the details of the project [here](https://github.com/kemaltulum/bouncmpe-senior-project/wiki/Component-Diagram)
 ### Prototype
