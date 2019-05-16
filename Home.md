@@ -6,13 +6,13 @@ Kemal Tulum
 The project aims to provide visual representation for user stories so that they can be more intuitively examined and understood in the workplace. The project is also an attempt to find out the best practices while visualizing user stories. Therefore, the implementation details of the project will be determined with the prior research on the area. 
 
 ## Visualization Types 
+* Card View
 * Collapsible Tree
-* Table View
+* Force Directed Graph
 * Word Cloud
 
 ## Live Demo
-[Website](http://user-story-env.eimxdc5v55.eu-central-1.elasticbeanstalk.com/) \
-[D3 Tree](https://www.npmjs.com/package/react-d3-tree)
+[Website](http://user-story-env.eimxdc5v55.eu-central-1.elasticbeanstalk.com/5c98984ba24f7a1256de6e4c) \
 
 ### Component Diagram
 You can look the details of the project [here](https://github.com/kemaltulum/bouncmpe-senior-project/wiki/Component-Diagram)
